@@ -27,8 +27,6 @@ My interests span machine learning, multimodal AI, computer vision, natural lang
 | ParkIQ                          | Computer Vision · AI Engineering |
 | MedGuide                        | AI Applications                  |
 | LoRa SNR Prediction             | Wireless · Applied ML            |
-| Graphene-based THz MIMO         | Wireless Research                |
-| LexTrack                        | Software Engineering             |
 
 ---
 
@@ -67,4 +65,3 @@ Git · GitHub · Docker · Kaggle · MATLAB · Vivado · CST Studio Suite
 
 [LinkedIn](https://www.linkedin.com/in/harshita-shibe-a53488327) · [GitHub](https://github.com/HarshitaShibe) · [Gmail](mailto:harshitaa2407@gmail.com)
 
-*Engineering AI for Sustainable Impact.*
